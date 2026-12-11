@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="YOUTUBE_DEMO_URL"><b>▶ Video demo</b></a> ·
+  <a href="https://www.youtube.com/@OrbitaStudio-l1p"><b>▶ Video demo</b></a> ·
   <a href="https://www.codester.com/items/78241/orbita-mobile-kmp-shopping-app-ui-kit"><b>Get the source on Codester</b></a> ·
   <a href="docs/CUSTOMIZATION.md"><b>Customization guide</b></a>
 </p>
@@ -68,10 +68,10 @@ Demo login: `demo@orbita.store` / `demo1234` · Demo coupon: `ORBIT10`
 
 | | |
 |---|---|
-| ▶ **Full demo** (Android + iPhone side by side) | YOUTUBE_DEMO_URL |
-| 📱 Short: One Compose codebase → Android + iPhone | YOUTUBE_SHORT_1_URL |
-| 📱 Short: A shopping flow in 30 seconds | YOUTUBE_SHORT_2_URL |
-| 📱 Short: Dark mode + Arabic RTL | YOUTUBE_SHORT_3_URL |
+| ▶ **Full demo** (Android + iPhone side by side) | _coming soon_ |
+| 📱 Short: One Compose codebase → Android + iPhone | _coming soon_ |
+| 📱 Short: A shopping flow in 30 seconds | _coming soon_ |
+| 📱 Short: Dark mode + Arabic RTL | _coming soon_ |
 
 ## Screenshots: iPhone
 
